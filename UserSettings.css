@@ -1,0 +1,515 @@
+/* General Button Styles */
+.styled-btn {
+  background: linear-gradient(135deg, #3b82f6, #1e40af);
+  color: white;
+  padding: 0.75rem 1.2rem;
+  border: none;
+  border-radius: 10px;
+  margin-top: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  height: 50px;
+}
+.settings-underline {
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(to right, #1e3a8a, #3b82f6); /* blue gradient */
+  margin-top: 10px;
+  border-radius: 2px;
+}
+.styled-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(30, 64, 175, 0.3);
+}
+
+.logout-btn {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+  margin-top: 10rem;
+}
+
+/* Logout Confirmation Popup */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.popup-box {
+  background: #040236;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.2);
+}
+
+
+.popup-buttons {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.confirm-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cancel-btn {
+  background-color: #e2e8f0;
+  color: #1e293b;
+  border: none;
+  padding: 0.5rem 1.2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.popup-message{
+  color: white;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 1rem 2rem;
+  background-color: #0e1a40;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+}
+
+.app-title {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  height: 40px;
+}
+
+.settings-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.settings-nav-link {
+  color: #ffffff;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.settings-nav-link:hover {
+  color: #00aeff;
+}
+
+/* Layout */
+.profile-page-container {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f7fa;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  border-right: 1px solid #ccc;
+  position: relative;
+  min-height: 100vh;
+  height: 100%;
+}
+
+.sidebar-content {
+  z-index: 2;
+  background: linear-gradient(135deg, #121f4c, #1c3777);
+  height: 100%;
+  min-height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+}
+
+.decorative-element,
+.decorative-element-2,
+.sidebar-overlay {
+  display: none;
+}
+
+.settings-title{
+  margin-bottom: 5px;
+}
+
+/* Profile Header */
+.profile-header {
+text-align: center;
+margin-top: 5rem;
+
+}
+
+.profile-avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+  
+}
+
+.profile-name {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+
+
+/* Profile Buttons */
+.buttons-container-settings {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Modern Profile Content Section */
+.profile-content {
+  flex: 1;
+  padding: 80px 3rem 3rem 3rem;
+  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  position: relative;
+  overflow-y: auto;
+  min-height: 100vh;
+}
+
+/* Background Pattern */
+.profile-content::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(59, 130, 246, 0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(139, 92, 246, 0.06) 0%, transparent 50%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.profile-content > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Modern Typography */
+.profile-content h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 50%, #06b6d4 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  letter-spacing: -1px;
+  line-height: 1.2;
+}
+
+.profile-content p {
+  margin-bottom: 2rem;
+  color: #64748b;
+  font-size: 0.95rem;
+  font-weight: 500;
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Modern Form Container */
+.edit-profile-form {
+  background: white;
+  padding: 1.25rem;
+  border-radius: 20px;
+  box-shadow: 
+    0 20px 40px rgba(0, 0, 0, 0.08),
+    0 8px 16px rgba(0, 0, 0, 0.04),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  position: relative;
+  overflow: hidden;
+  max-width: 850px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+/* Form Top Accent */
+.edit-profile-form::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #3b82f6 0%, #06b6d4 50%, #8b5cf6 100%);
+  border-radius: 24px 24px 0 0;
+}
+
+/* Form Field Groups */
+.form-field-group {
+  position: relative;
+  margin-bottom: 0.6rem;
+}
+
+.edit-profile-form label {
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #374151;
+  margin-bottom: 0.35rem;
+  display: block;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  position: relative;
+}
+
+.edit-profile-form label::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  background: linear-gradient(135deg, #3b82f6, #06b6d4);
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 0.5rem;
+  box-shadow: 0 0 6px rgba(59, 130, 246, 0.4);
+}
+
+/* Read-only Fields Styling */
+.edit-profile-form input[type="text"],
+.edit-profile-form input[type="email"] {
+  width: 100%;
+  padding: 0.6rem 1rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #374151;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 
+    0 2px 4px rgba(0, 0, 0, 0.05),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+  position: relative;
+}
+
+.edit-profile-form input[type="text"]:read-only,
+.edit-profile-form input[type="email"]:read-only {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e2e8f0 100%);
+  color: #64748b;
+  cursor: not-allowed;
+  border-color: #cbd5e1;
+}
+
+.edit-profile-form input[type="text"]:focus,
+.edit-profile-form input[type="email"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 
+    0 0 0 3px rgba(59, 130, 246, 0.1),
+    0 4px 8px rgba(59, 130, 246, 0.08);
+  transform: translateY(-1px);
+}
+
+/* File Upload Styling */
+.file-upload-container {
+  position: relative;
+  margin-bottom: 0.4rem;
+}
+
+.edit-profile-form input[type="file"] {
+  width: 100%;
+  padding: 1.1rem;
+  border: 3px dashed #cbd5e1;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  font-size: 0.9rem;
+  color: #64748b;
+  text-align: center;
+  position: relative;
+}
+
+.edit-profile-form input[type="file"]::before {
+  content: '📁 Click to select or drag & drop your profile picture';
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.edit-profile-form input[type="file"]:hover {
+  border-color: #3b82f6;
+  background: linear-gradient(135deg, #dbeafe 0%, #e0f2fe 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 8px 16px rgba(59, 130, 246, 0.12),
+    0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+.edit-profile-form input[type="file"]:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* File Info Styling */
+.file-info {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+  border-radius: 10px;
+  border-left: 4px solid #3b82f6;
+  margin-top: 0.5rem;
+  box-shadow: 0 2px 4px rgba(59, 130, 246, 0.08);
+}
+
+.file-info::before {
+  content: 'ℹ️';
+  font-size: 1rem;
+}
+
+.edit-profile-form small {
+  color: #3b82f6;
+  font-weight: 600;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+/* Modern Save Button */
+.edit-profile-form button {
+  background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+  color: white;
+  padding: 0.6rem 1.5rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: 
+    0 6px 12px rgba(59, 130, 246, 0.24),
+    0 3px 6px rgba(0, 0, 0, 0.08);
+  position: relative;
+  overflow: hidden;
+  margin-top: 0.6rem;
+  align-self: flex-start;
+  min-width: 150px;
+}
+
+.edit-profile-form button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
+  transition: left 0.6s ease;
+}
+
+.edit-profile-form button:hover::before {
+  left: 100%;
+}
+
+.edit-profile-form button:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #1e40af 100%);
+  transform: translateY(-2px);
+  box-shadow: 
+    0 12px 24px rgba(59, 130, 246, 0.32),
+    0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.edit-profile-form button:active {
+  transform: translateY(-1px);
+  box-shadow: 
+    0 8px 16px rgba(59, 130, 246, 0.24),
+    0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .profile-content {
+    padding: 60px 1.5rem 1.5rem 1.5rem;
+  }
+  
+  .profile-content h2 {
+    font-size: 1.75rem;
+    text-align: center;
+  }
+  
+  .profile-content p {
+    font-size: 0.9rem;
+    text-align: center;
+  }
+  
+  .edit-profile-form {
+    padding: 1.5rem;
+    border-radius: 16px;
+    gap: 1.25rem;
+  }
+  
+  .edit-profile-form input[type="text"],
+  .edit-profile-form input[type="email"] {
+    padding: 0.675rem 0.875rem;
+    font-size: 0.85rem;
+  }
+  
+  .edit-profile-form input[type="file"] {
+    padding: 1.25rem;
+    font-size: 0.85rem;
+  }
+  
+  .edit-profile-form button {
+    width: 100%;
+    padding: 0.75rem 1.25rem;
+    font-size: 0.9rem;
+  }
+}
